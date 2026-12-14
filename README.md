@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/wingxxh11/emberfall-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 [![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/wingxxh11/emberfall-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
-Emberfall Tactics — hold the lantern bridge for three waves. Four keepers (knight, archer, ember mage, lantern cleric) face raiders, brutes, hex shamans and the Ogre of the Toll on an 8x6 bridge of cover crates, lantern steps, wet moss and a burning brazier. Positioning is the weapon: an ally opposite an enemy grants a +6 flank, Sora's mark adds +3, cover and shieldwall blunt incoming hits, and every enemy telegraphs its intent with a dashed arrow and damage pill before it strikes. Clear a wave, choose a blessing, and hold until dawn.
+Tidebound Tactics — shove the deep back into the deep. Three harbor knights (Bram the tide hammer, Sella the harpooner, Mira the wave caller) hold an 8x6 dock against crab brutes, eel spitters, urchins and the Old Leviathan. Displacement is the weapon: Bram's hammer shoves, Sella's harpoon drags, Mira's wave slam pushes everyone at once — and the harbor does the killing, because whirlpools drown, storm pylons zap for 12, and coral spikes bite. Every enemy telegraphs its move and damage with a dashed arrow before it strikes, so one good shove turns its own plan against it. Clear a wave, choose a blessing, and hold until the tide goes out.
 
 ## Run it
 
@@ -12,7 +12,7 @@ Emberfall Tactics — hold the lantern bridge for three waves. Four keepers (kni
 node serve.ts
 ```
 
-Then open http://localhost:8080 — click a hero, move on blue tiles, attack red-ringed enemies, Tab cycles heroes, Enter ends the turn, R restarts. Screenshot scenes live at `?shot=1` to `?shot=4`.
+Then open http://localhost:8080 — click a hero, move on blue tiles, attack red-ringed enemies, Tab cycles heroes, Enter ends the turn, 1-3 picks a blessing, R restarts. Screenshot scenes live at `?shot=1` to `?shot=4`.
 
 ---
 

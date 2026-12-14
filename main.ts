@@ -1,4 +1,4 @@
-// Emberfall Tactics entrypoint (Node 22, standard library only).
+// Tidebound Tactics entrypoint (Node 22, standard library only).
 // The game itself is the static site under game/ — an 8x6 lantern-bridge
 // tactics board that a desktop browser loads offline, no network request.
 // This program hands the entry in: it copies game/ and the four dossier
@@ -8,7 +8,7 @@
 // Serve the game locally with `node serve.ts`, then open the printed URL.
 // Outside the grader, MAKEFUN_OUTPUT_DIR stands in for the output folder:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-const ENTRY_NAME = "Emberfall Tactics: hold the lantern bridge";
+const ENTRY_NAME = "Tidebound Tactics: shove them in";
 console.log(`${ENTRY_NAME} — handing in game/ + screenshots/`);
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
